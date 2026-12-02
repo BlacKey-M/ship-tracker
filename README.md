@@ -66,19 +66,6 @@ python ship_tracker.py --lat "您的纬度" --lon "您的经度" --name "示例�
 
 度、分、秒可以用 `°` `'` `"` 或中文「度分秒」，半球写在前或后均可。未写半球时，纬度按北纬、经度按东经理解。请填写您自己的数值。这些坐标只留在你电脑上，不会上传到仓库。
 
-## 打包
-
-已打包的 Windows 可执行文件见 [v1.3.1 Release](https://github.com/BlacKey-M/ship-tracker/releases/tag/v1.3.1)。需要中文文件名时，请下载 `ship-tracker-windows-v1.3.1.zip`，解压后得到「船舶点位距离跟踪.exe」。也可直接下载 `ship-tracker-windows-v1.3.1.exe`（同一程序；GitHub Release 无法保存中文附件名，会改成 default.exe）。因文件超过 100 MB，放在 Release 中，而不是源码目录里。
-
-如需做成独立程序，可使用 PyInstaller。不要把含有真实船位的 `settings.json`、截图或历史 CSV 打进发布包。
-
-```bash
-pip install pyinstaller
-pyinstaller --noconfirm --onefile --name "船舶点位距离跟踪" ship_tracker.py
-```
-
-Windows 上若附带字体文件，`--add-data` 的分隔符用分号。只做图形界面时可加 `--windowed`。
-
 ## 说明
 
 - 距离是两点间的大圆 / 测地线距离，不是实际航道里程。
