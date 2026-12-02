@@ -1,0 +1,3 @@
+matplotlib
+geographiclib
+rapidocr-onnxruntime
