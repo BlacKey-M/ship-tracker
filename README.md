@@ -68,7 +68,7 @@ python ship_tracker.py --lat "您的纬度" --lon "您的经度" --name "示例�
 
 ## 打包
 
-已打包的 Windows 可执行文件见 [v1.3.1 Release](https://github.com/BlacKey-M/ship-tracker/releases/tag/v1.3.1)（`ship-tracker-windows-v1.3.1.exe`）。因文件超过 100 MB，放在 Release 中，而不是源码目录里。
+已打包的 Windows 可执行文件见 [v1.3.1 Release](https://github.com/BlacKey-M/ship-tracker/releases/tag/v1.3.1)。需要中文文件名时，请下载 `ship-tracker-windows-v1.3.1.zip`，解压后得到「船舶点位距离跟踪.exe」。也可直接下载 `ship-tracker-windows-v1.3.1.exe`（同一程序；GitHub Release 无法保存中文附件名，会改成 default.exe）。因文件超过 100 MB，放在 Release 中，而不是源码目录里。
 
 如需做成独立程序，可使用 PyInstaller。不要把含有真实船位的 `settings.json`、截图或历史 CSV 打进发布包。
 
